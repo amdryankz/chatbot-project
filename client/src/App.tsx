@@ -2,10 +2,10 @@ import { BrowserRouter } from "react-router";
 import { Routes, Route } from "react-router";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import LoginPage from "./views/LoginPage";
-import RegisterPage from "./views/RegisterPage";
-import ChatbotPage from "./views/ChatbotPage";
-import BaseLayout from "./views/BaseLayout";
+import LoginPage from "./pages/LoginPage";
+import RegisterPage from "./pages/RegisterPage";
+import ChatbotPage from "./pages/ChatbotPage";
+import BaseLayout from "./pages/BaseLayout";
 
 function App() {
   return (
